@@ -24,9 +24,9 @@ repository = "https://github.com/Query-farm/vgi-charset"
 # wasm32, and the browser transport serves over a byte channel rather than HTTP.
 vgi = { version = "0.53.2", default-features = false }
 vgi-rpc = { version = "0.33.1", default-features = false, features = ["macros"] }
-arrow-array = "59.2"
-arrow-buffer = "59.2"
-arrow-schema = "59.2"
+arrow-array = "60.2"
+arrow-buffer = "60.2"
+arrow-schema = "60.2"
 
 # Character-encoding detection + transcoding. Both are pure Rust, no native
 # deps, and MSRV-friendly (build clean on Rust 1.86):
